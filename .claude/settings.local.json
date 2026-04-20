@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -X POST \"http://localhost:3000/api/auth/login\" -H \"Content-Type: application/json\" -d '{\"\"\"\"email\"\"\"\":\"\"\"\"admin@admin.com\"\"\"\",\"\"\"\"password\"\"\"\":\"\"\"\"admin123\"\"\"\"}')",
+      "Bash(grep -r \"incidente\\\\|checklist\\\\|participante\" 'C:\\\\Users\\\\M S I\\\\Desktop\\\\proyec1F' --include=*.js --include=*.jsx)",
+      "Bash(grep -r \"reporte\\\\|incidente\" 'C:\\\\Users\\\\M S I\\\\Desktop\\\\proyec1F\\\\BACKEND' --include=*.js)",
+      "Bash(grep -r \"operador\\\\|guia\\\\|guide\\\\|operator\" 'C:\\\\Users\\\\M S I\\\\Desktop\\\\proyec1F\\\\FRONTEND\\\\src' --include=*.js --include=*.jsx)",
+      "Bash(find 'C:\\\\Users\\\\M S I\\\\Desktop\\\\proyec1F' -type f \\\\\\(-name *checklist* -o -name *incident* -o -name *incidente* -o -name *reporte* -o -name *report* \\\\\\))",
+      "Bash(grep -r \"post.*activ\\\\|after.*activ\\\\|before.*activ\" 'C:\\\\Users\\\\M S I\\\\Desktop\\\\proyec1F\\\\FRONTEND\\\\src' --include=*.jsx)",
+      "Bash(node -e \":*)",
+      "Bash(xargs grep:*)",
+      "Bash(grep -rn \"mis\\\\|mis_reservas\\\\|mis reservas\" /c/Users/M S I/Desktop/proyec1F/FRONTEND/src/pages -i --include=*.jsx --include=*.js)",
+      "Bash(find /c/Users/Erika/Desktop/proyecfinal/codigo/v10/proyec1F/FRONTEND/src/Components/Administrador -type f -name *.jsx -o -name *.js -o -name *.tsx -o -name *.ts)",
+      "Bash(xargs cat:*)",
+      "Bash(ls -la /c/Users/Erika/Desktop/proyecfinal/codigo/v10/proyec1F/FRONTEND/src/Components/Administrador/*.jsx)",
+      "Bash(find /c/Users/Erika/Desktop/proyecfinal/codigo/v10/proyec1F/FRONTEND/src/Components/Administrador -type f -name *.js -o -name *.jsx)",
+      "Bash(grep -r \"grupo sanguíneo\\\\|grupo sanguineo\" /c/Users/Erika/Desktop/proyecfinal/codigo/v10/proyec1F/FRONTEND --include=*.jsx)",
+      "Bash(find C:UsersErikaDesktopproyecfinalcodigov10proyec1FFRONTENDsrcComponentsAdministrador -type f -name *[Uu]suario* -o -type f -name *[Uu]sers* -o -type f -name *[Gg]estion*)"
+    ]
+  }
+}
